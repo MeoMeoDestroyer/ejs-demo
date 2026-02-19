@@ -13,7 +13,9 @@ app.get('/' , (req, res) => {
         color: "purple",
         food: "bun bo hue",
         grade: 3.9,
-        age: 24
+        age: 24,
+        hobbies: ['gaming', 'sleeping', 'eating'],
+        skincare: ['wash face', 'vitamint c serum', 'moisturizer']
 
     }
     res.render('home', { user });

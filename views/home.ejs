@@ -23,5 +23,20 @@
     <% } else { %>
         <h3> Let's go to get matcha</h3>
     <% } %>
+
+    <h4> Hobbies</h4>
+    <ul>
+    <% user.hobbies.forEach(hobby => { %>
+        <li><%= hobby %></li>
+        <% }) %>
+    </ul>
+
+    <h4>Skincare Routine</h4>
+    <ol>
+    <% user.skincare.forEach(item => { %>
+        <li><%= item %></li>
+        <% }) %>
+    </ol>
+    
 </body>
 </html>
